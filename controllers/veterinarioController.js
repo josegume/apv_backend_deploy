@@ -1,11 +1,11 @@
 import Veterinario from "../models/Veterinario.js";
 import generarJWT from "../models/helpers/gererarJWT.js";
 import generaId from "../models/helpers/generaId.js";
-import emailRegistro from "../models/helpers/EmailRegistro.js";
+import emailRegistro from "../models/helpers/emailRegistro.js";
 import emailOlvidePassword from "../models/helpers/emailOlvidePassword.js";
 
 const registrar = async (req, res) => {
-
+    
     const { email, nombre } = req.body;
 
     // Prevenir usuarios duplicados
